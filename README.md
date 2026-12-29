@@ -3,20 +3,8 @@
 **KMPify** is a Kotlin tool that helps **migrate Android Jetpack Compose projects** to **Kotlin Multiplatform (KMP)** with minimal effort. Available as both a **CLI tool** and **Desktop GUI**.
 ![KMPify in Action](docs/screenshots/main_window.png)
 
-## Why Use KMPify?
+## Before and after
 
-Migrating to Kotlin Multiplatform allows you to share code across multiple platforms. KMPify automates the repetitive tasks, It automatically scans `.kt` files and applies a series of smart transformations to:
-
-- Replace Android-specific resource imports with their KMP-compatible counterparts
-- Convert `R.drawable`, `R.string`, and `R.font` references to `Res.drawable`, `Res.string`, etc.
-- Rebuild imports cleanly and inject resource references where needed
-- Replace annotations like `@DrawableRes` and `@StringRes` with their KMP alternatives
-- Replace previews, viewModels, and other common Compose elements
-
-for more about migration steps see [MigrationSteps](docs/MigrationGuide.md)
-
----
-### Example
 **Before** (Android):
 ```kotlin
 import com.example.android.R
@@ -44,6 +32,18 @@ fun MainScreen() {
     Text(stringResource(resource = Res.string.app_name))
 }
 ```
+
+## Why Use KMPify?
+
+Migrating to Kotlin Multiplatform allows you to share code across multiple platforms. KMPify automates the repetitive tasks, It automatically scans `.kt` files and applies a series of smart transformations to:
+
+- Replace Android-specific resource imports with their KMP-compatible counterparts
+- Convert `R.drawable`, `R.string`, and `R.font` references to `Res.drawable`, `Res.string`, etc.
+- Rebuild imports cleanly and inject resource references where needed
+- Replace annotations like `@DrawableRes` and `@StringRes` with their KMP alternatives
+- Replace previews, viewModels, and other common Compose elements
+
+for more about migration steps see [MigrationSteps](docs/MigrationGuide.md)
 
 ## Features
 
